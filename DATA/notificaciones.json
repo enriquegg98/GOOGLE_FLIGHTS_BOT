@@ -1,0 +1,22 @@
+{
+  "BOG-SMR-2026-06-10": {
+    "last_price": 310680,
+    "last_notified_at": "2026-05-05T20:25:04.647400",
+    "best_price_ever": 310680,
+    "best_dates": [
+      "2026-06-10",
+      "2026-06-17"
+    ],
+    "best_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoqEgoyMDI2LTA2LTEwag0IAhIJL20vMDFkenljcg0IAxIJL20vMDJuc2xjGioSCjIwMjYtMDYtMTcqDQgDEgkvbS8wMm5zbGNyDQgCEgkvbS8wMWR6eWNAAUgBcAGCAQsI____________AZgBAQ"
+  },
+  "BOG-SMR-2026-06-11": {
+    "last_price": 370890,
+    "last_notified_at": "2026-05-07T12:30:14.273824",
+    "best_price_ever": 370890,
+    "best_dates": [
+      "2026-06-11",
+      "2026-06-18"
+    ],
+    "best_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoqEgoyMDI2LTA2LTExag0IAhIJL20vMDFkenljcg0IAxIJL20vMDJuc2xjGioSCjIwMjYtMDYtMTgqDQgDEgkvbS8wMm5zbGNyDQgCEgkvbS8wMWR6eWNAAUgBcAGCAQsI____________AZgBAQ"
+  }
+}

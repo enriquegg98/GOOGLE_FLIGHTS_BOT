@@ -1,0 +1,44 @@
+google_flights_bot/
+│
+├── config.py                 # Todo el control en un solo lugar
+├── analizar.py               # OJO, consultar_vuelos_v2.py depende de este archivo
+├── secrets.py                # Tokens (ignorado por git)
+├── scraper.py                # Todo lo que habla con Google Flights
+├── notifier.py               # Solo Telegram (simple)
+├── main.py                   # El orquestador principal (punto de entrada), se debe cambiar el nombre a main despues de la migración
+│
+├── data/                     # Carpeta para archivos generados
+│   ├── historico.csv         # Precios vistos (append siempre)
+│   └── notificaciones.json   # Última notificación por ruta
+│
+├── logs/                     # Errores y ejecuciones
+│   └── bot.log
+│
+└── requirements.txt
+
+*********************************************
+
+
+
+
+## Contexto del Proyecto - Google Flights Bot
+
+Estructura actual (Fase 2 completada - Telegram funcionando):
+
+google_flights_bot/
+├── analizar.py              # Parser - decodifica respuestas y extrae vuelos
+├── secrets.py               # Secretos - cookies, tokens (NO versionar)
+├── config.py                # Configuración - parámetros del sistema
+├── scraper.py               # Comunicación - interactúa con Google Flights
+├── notifier.py              # Notificaciones - envía alertas a Telegram
+├── consultar_vuelos.py      # Lógica negocio - busca mejores precios (módulo puro)
+├── main.py                  # Orquestador - punto de entrada (python main.py)
+├── requirements.txt         # Dependencias - requests>=2.31.0
+├── data/                    # Datos persistentes
+│   ├── resultados_precios.json
+│   ├── resultados_precios.csv
+│   └── notificaciones.json
+└── logs/                    # Registros (reservado)
+
+Flujo: main.py → consultar_vuelos.py → scraper.py → analizar.py → Google Flights
+Notificaciones: main.py → notifier.py → Telegram
